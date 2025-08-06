@@ -1,0 +1,14 @@
+.info{ 
+    text-align: center;
+    background-color: rgb(247, 213, 213);
+    
+    
+}
+
+.card{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    background-color: rgb(222, 225, 224);
+
+}
